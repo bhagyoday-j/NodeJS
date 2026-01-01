@@ -1,0 +1,10 @@
+<% if(errors.length > 0) { %> 
+  <div class="alert alert-danger mt-3">
+    <ul>
+      <% errors.forEach(function(error) { %>
+        <!-- msg defined in express-validator package -->
+        <li><%= error.msg %></li>
+      <% }); %>
+    </ul>
+  </div>
+<% } %> 
